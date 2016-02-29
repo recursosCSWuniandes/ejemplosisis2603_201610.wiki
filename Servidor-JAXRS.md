@@ -1,7 +1,7 @@
 # Tabla de contenidos
 -  [Introducción](#introducción)
 -  [API](#api-de-la-aplicación-servidor-jaxrs)
-  - [Entidad Book](#entidad-city)
+  - [Entidad City](#entidad-city)
 
 # API Rest
 ## Introducción
