@@ -1,6 +1,6 @@
 # Tabla de contenidos
 -  [Introducción](#introducción)
--  [API](#api-de-la-aplicación-bookstore)
+-  [API](#api-de-la-aplicación-servidor-jaxrs)
   - [Entidad Book](#entidad-city)
 
 # API Rest
